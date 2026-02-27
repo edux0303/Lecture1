@@ -67,5 +67,5 @@ class Cliente:
 
 
 c1 = Cliente(name="Mario Bianchi", email="s311333@studenti.polito.it", categoria="Gold")
-c2 = Cliente(name="Carlo Masone", email="carlo.masone.polito.it", categoria="Platinum")
+c2 = Cliente(name="Carlo Masone", email="carlo.masone.polito.it", categoria="Gold")
 print(c2.descrizione())
